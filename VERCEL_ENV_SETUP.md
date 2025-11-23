@@ -175,7 +175,7 @@ live
 
 **Example:**
 ```
-sk_test_51AbC123dEf456GhI789JkL012MnO345PqR678StU901VwX234Yz
+<!-- sk_test_51AbC123dEf456GhI789JkL012MnO345PqR678StU901VwX234Yz -->
 ```
 
 **Environments:** ☑️ Production, ☑️ Preview, ☑️ Development
@@ -195,7 +195,7 @@ sk_test_51AbC123dEf456GhI789JkL012MnO345PqR678StU901VwX234Yz
 
 **Example:**
 ```
-sk_live_51AbC123dEf456GhI789JkL012MnO345PqR678StU901VwX234Yz
+<!-- sk_live_51AbC123dEf456GhI789JkL012MnO345PqR678StU901VwX234Yz -->
 ```
 
 **Environments:** ☑️ Production only
