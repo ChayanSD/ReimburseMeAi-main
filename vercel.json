@@ -1,0 +1,38 @@
+{
+  "buildCommand": "pnpm -C apps/web build",
+  "installCommand": "corepack enable && corepack prepare pnpm@8.15.0 --activate && corepack pnpm install --prod=false && corepack pnpm install --prod=false --dir apps/web",
+  "outputDirectory": "apps/web/build",
+  "framework": "vite",
+  "rewrites": [
+    {
+      "source": "/((?!build/client).*)",
+      "destination": "/server/index.js"
+    }
+  ],
+  "env": {
+    "STRIPE_MODE": "live"
+  },
+  "headers": [
+    {
+      "source": "/api/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "X-XSS-Protection",
+          "value": "1; mode=block"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        }
+      ]
+    }
+  ]
+}
